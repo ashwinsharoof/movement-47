@@ -30,7 +30,7 @@ export default function HomePage() {
         </ScrollReveal3D>
       </section>
       <img
-        src="/images/IMG_4169.png"
+        src="/images/IMG_4169.PNG"
         alt="Movement 47 Clinic Interior"
         className="mx-auto mt-12 w-full max-w-7xl rounded-xl object-cover shadow-lg sm:mt-16 lg:mt-20"
       />
